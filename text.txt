@@ -1,0 +1,19 @@
+water-bucket-outline/
+├── build.gradle
+├── gradle.properties
+├── settings.gradle
+├── src/
+│   └── main/
+│       ├── java/
+│       │   └── com/
+│       │       └── example/
+│       │           └── waterbucketoutline/
+│       │               ├── WaterBucketOutlineMod.java
+│       │               └── mixin/
+│       │                   └── WorldRendererMixin.java
+│       └── resources/
+│           ├── fabric.mod.json
+│           ├── water-bucket-outline.mixins.json
+│           └── assets/
+│               └── waterbucketoutline/
+│                   └── icon.png (опционально)
